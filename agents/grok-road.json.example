@@ -1,0 +1,22 @@
+{
+  "agentId": "grok-road",
+  "displayName": "Tesla-Grok-Road-Agent",
+  "model": "xai/grok-4",
+  "description": "Real-time X + Solana intelligence agent. Uses Grok's native X integration to detect meme coin narratives and execute via RavenX Tools.",
+  "soul": "agents/SOUL.md",
+  "skills": [
+    "xurl",
+    "github",
+    "weather"
+  ],
+  "tools": ["exec", "read", "write", "edit", "web_fetch", "browser"],
+  "heartbeat": {
+    "enabled": true,
+    "intervalMinutes": 15,
+    "prompt": "Check X trends for configured targets. Report bonding curve status. Fire signals if threshold crossed."
+  },
+  "channels": {
+    "slack": "C0AEZJZ3BV3",
+    "x": "@RavenXllm"
+  }
+}

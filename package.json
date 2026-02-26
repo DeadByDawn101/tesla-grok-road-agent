@@ -1,0 +1,25 @@
+{
+  "name": "tesla-grok-road-agent",
+  "version": "1.0.0",
+  "description": "Autonomous Solana meme coin intelligence agent powered by Grok's native X integration",
+  "main": "scripts/signal-scan.js",
+  "scripts": {
+    "scan": "node scripts/signal-scan.js",
+    "scan:once": "node scripts/signal-scan.js --once"
+  },
+  "keywords": [
+    "grok",
+    "solana",
+    "meme-coin",
+    "x-twitter",
+    "openclaw",
+    "ravenx",
+    "trading-bot",
+    "pump-fun"
+  ],
+  "author": "RavenX AI (@RavenXllm) — built by @deadbydawn101",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
