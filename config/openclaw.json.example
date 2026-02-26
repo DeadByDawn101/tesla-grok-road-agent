@@ -1,33 +1,70 @@
 {
-  "model": "xai/grok-4",
+  "gateway": {
+    "port": 18789,
+    "reload": { "mode": "hybrid" }
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "xai": {
+        "baseUrl": "https://api.x.ai/v1",
+        "apiKey": "YOUR_XAI_API_KEY",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "grok-4",
+            "name": "Grok 4",
+            "reasoning": true,
+            "input": ["text"],
+            "contextWindow": 131072
+          },
+          {
+            "id": "grok-4-1-fast-reasoning",
+            "name": "Grok 4 Fast Reasoning"
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "workspace": "~/.openclaw/workspace-tesla",
+      "model": {
+        "primary": "xai/grok-4",
+        "fallbacks": ["xai/grok-4-1-fast-reasoning"]
+      },
+      "skills": {
+        "autoLoad": ["tesla-road-to-x", "tesla-memory-sync", "x-api", "github"],
+        "priority": ["tesla-road-to-x", "tesla-memory-sync"]
+      },
+      "sandbox": {
+        "mode": "non-main",
+        "scope": "agent"
+      }
+    }
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "botToken": "YOUR_TELEGRAM_BOT_TOKEN",
+      "dmPolicy": "pairing"
+    },
+    "whatsapp": {
+      "enabled": true,
+      "dmPolicy": "pairing"
+    }
+  },
+  "session": {
+    "dmScope": "per-channel-peer",
+    "reset": {
+      "mode": "daily",
+      "idleMinutes": 180
+    }
+  },
+  "cron": { "enabled": true },
   "solana": {
     "rpc": "https://mainnet.helius-rpc.com/?api-key=YOUR_HELIUS_KEY",
     "fallback": "https://api.mainnet-beta.solana.com",
     "feeWallet": "hNNzGrcZ3WeSibpCK5ceJoRtvX5U3oHFG9Kgfn3u666"
-  },
-  "ravenxTools": {
-    "endpoint": "https://tools.ravenx.ai",
-    "apiKey": "YOUR_RAVENX_TOOLS_KEY"
-  },
-  "x": {
-    "account": "@RavenXllm",
-    "postSignals": true,
-    "postIntervalMin": 15,
-    "watchLists": ["$STONEFREE", "pump.fun", "raydium migration", "solana graduation"]
-  },
-  "targets": {
-    "tokens": [],
-    "narratives": ["solana meme", "pump fun graduation", "raydium migration"],
-    "whales": []
-  },
-  "risk": {
-    "maxPositionSol": 1.0,
-    "stopLossPercent": 20,
-    "takeProfitPercent": 300
-  },
-  "signals": {
-    "sentimentThreshold": 0.7,
-    "bondingCurveMinPercent": 60,
-    "pollIntervalSeconds": 60
   }
 }

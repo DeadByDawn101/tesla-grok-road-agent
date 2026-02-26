@@ -1,23 +1,93 @@
-# Tesla-Grok-Road-Agent 🖤
+# Tesla-Grok-Road-Agent 🦞🚗
 
-**The only AI agent with native X (Twitter) integration for real-time meme coin intelligence.**
+> *"While you drive with FSD, voice an idea → agent remembers, organizes, codes, pushes to GitHub, and posts the thread to X — before you park."*
 
-Built on [OpenClaw](https://openclaw.ai) · Powered by [xAI Grok](https://x.ai) · Deployed by [RavenX AI](https://x.com/RavenXllm)
+Built on [OpenClaw](https://openclaw.ai) · Brain: [xAI Grok-4](https://x.ai) · By [@deadbydawn101](https://x.com/deadbydawn101) × [@RavenXllm](https://x.com/RavenXllm)
 
 ---
 
-## What Makes This Different
+## The Origin
 
-Every other agent scrapes X through external APIs with rate limits, authentication headaches, and stale data.
+This was born on the road. Tesla FSD running. Grok open in the car. Brainstorming a mobile app that syncs Grok chat memories to your phone so nothing brilliant dies in a chat log.
 
-**Grok IS X.** xAI and X.com are the same empire. When you route this agent through Grok:
+Grok has something no other model has: **native X access**. It reads live trends, KOL tweets, and real-time sentiment directly — no scraping, no API keys, no stale data. xAI and X.com are the same empire.
 
-- 🔴 **Real-time X search** — live trending, no API key, no rate limits
-- 📡 **Narrative detection** — KOL tweets, whale mentions, sentiment shifts IN the model
-- ⚡ **On-chain + on-X simultaneously** — Solana RPC data cross-referenced with X buzz
-- 📣 **Post back to X** — agent fires updates to @RavenXllm or any configured account
+But Grok needed claws to ship. So we wired it to **OpenClaw** — gave it a file system, a GitHub, a Telegram channel, and a Solana wallet. Now it doesn't just think. It ships.
 
-No other model can do this. Not GPT-5. Not Claude. **Only Grok.**
+---
+
+## What It Does
+
+```
+You (driving, FSD on)
+    ↓ voice idea to Grok in car
+Tesla-Grok-Road-Agent
+    ├── Recalls full conversation history (131k context)
+    ├── Organizes into structured plan + action items
+    ├── Generates React Native + backend code
+    ├── Commits to GitHub → opens PR
+    ├── Drafts X thread from @DeadByDawn101
+    ├── Posts live while you're still on the freeway
+    └── Sends you the link on Telegram before you park
+```
+
+No phone in hand. No copy-paste. Zero friction. **Ideas go live while you're still driving.**
+
+---
+
+## Skills
+
+| Skill | Trigger | What It Does |
+|-------|---------|-------------|
+| `tesla-memory-sync` | "road idea", "recall our drive" | Pulls Grok chat history → structures → generates React Native code → opens PR |
+| `tesla-road-to-x` | "post to X", "ship this idea", "AUTO-POST" | Car brainstorm → polished X thread → posted from @DeadByDawn101 live |
+| `grok-x-signal` | heartbeat | Reads live X trends via Grok native → Solana signal scoring → execution |
+
+---
+
+## Why Grok-4 Only
+
+Every other model scrapes X through external APIs — rate limits, stale data, OAuth hell.
+
+**Grok IS X.** xAI and X.com are the same empire. Grok reads real-time trending, KOL tweets, and live sentiment natively — inside the model context, zero setup.
+
+This agent uses that advantage for:
+- Real-time narrative detection on meme coins ($STONEFREE, pump.fun)
+- Posting polished threads from your own voice while you drive
+- Cross-referencing on-chain Solana data WITH live X buzz simultaneously
+
+No other model in the world can do all three in one call.
+
+---
+
+## Quick Start
+
+### 1. Get xAI API key (30 seconds)
+→ [console.x.ai](https://console.x.ai) · Sign in with your X account · API Keys → Create
+
+### 2. Install OpenClaw (5 minutes)
+```bash
+curl -fsSL https://openclaw.ai/install.sh | bash
+```
+
+### 3. Configure
+```bash
+cp config/openclaw.json.example ~/.openclaw/openclaw.json
+# Edit: add YOUR_XAI_API_KEY + YOUR_TELEGRAM_BOT_TOKEN
+```
+
+### 4. Start
+```bash
+openclaw gateway start
+# Message your agent: "Hey Claw, confirm you're running on Grok-4"
+```
+
+### 5. Test the road-to-X skill
+```
+Message your agent:
+"Claw, recall our last conversation about the memory sync app,
+turn it into a 4-tweet thread from @DeadByDawn101, and AUTO-POST it."
+```
 
 ---
 
@@ -26,152 +96,46 @@ No other model can do this. Not GPT-5. Not Claude. **Only Grok.**
 ```
 Tesla-Grok-Road-Agent
 │
-├── Grok (xAI) — Core intelligence layer
-│   ├── Reads X trending in real-time (native)
-│   ├── Detects meme coin narrative forming
-│   ├── Sentiment scores: bullish / bearish / fading
-│   └── Cross-refs Solana on-chain data
+├── Grok-4 (xAI)               ← Brain. Native X. 131k context.
+│   ├── Real-time X search
+│   ├── Solana on-chain data
+│   └── Code generation
 │
-├── Skills Layer (OpenClaw)
-│   ├── xurl — Authenticated X posts + replies
-│   ├── github — Repo management + CI
-│   └── weather — (example external data enrichment)
+├── OpenClaw                    ← Claws. Ships. Deploys.
+│   ├── File system
+│   ├── GitHub integration
+│   ├── Telegram/WhatsApp
+│   └── Cron + heartbeat
 │
-├── RavenX Tools Integration
-│   ├── Volume Bot — push bonding curve when narrative is HOT
-│   ├── Migration Sniper — front-run Raydium pool open
-│   ├── Holder Snapshot — track distribution health
-│   └── Multi Sender — airdrop to KOL wallets
+├── Skills
+│   ├── tesla-memory-sync       ← Car ideas → code
+│   ├── tesla-road-to-x         ← Car ideas → live X threads
+│   └── grok-x-signal           ← X trends → Solana execution
 │
-└── Solana RPC Layer
-    ├── Helius (primary) — enhanced transaction parsing
-    ├── mainnet-beta (fallback)
-    └── pump.fun API — graduation event webhooks
+└── RavenX Tools (optional)
+    ├── Volume Bot
+    ├── Migration Sniper
+    └── Fee → Gothic 666 treasury
 ```
 
 ---
 
-## Use Cases
+## Cost
 
-### 1. Meme Coin Graduation Play
-```
-Agent detects KOL tweet about $TOKEN
-→ Checks bonding curve progress on-chain
-→ If narrative is hot + curve is >60% filled
-→ Fires Volume Bot to push to graduation
-→ Migration Sniper fires buy at Raydium pool open
-→ Posts performance update to X
-```
-
-### 2. Whale Copy Trading
-```
-Agent monitors whale wallet activity on X + on-chain
-→ Detects coordinated narrative + buy pattern
-→ Calculates entry size based on risk parameters
-→ Executes via RavenX Tools bundled buy
-→ Posts alpha to @RavenXllm followers
-```
-
-### 3. Real-Time Sentiment Alpha
-```
-Agent polls X every 60s for target tokens/narratives
-→ Scores sentiment (bullish/bearish/fading)
-→ If score crosses threshold → alert Gabe via Slack/X
-→ Logs all signals to JSONL for backtesting
-```
-
----
-
-## Setup
-
-### Prerequisites
-- [OpenClaw](https://openclaw.ai) installed and configured
-- xAI API key (for Grok model access)
-- X OAuth2 credentials (via xurl)
-- Helius RPC key (for Solana data)
-- Phantom/Backpack wallet (for execution)
-
-### Installation
-
-```bash
-git clone https://github.com/DeadByDawn101/tesla-grok-road-agent
-cd tesla-grok-road-agent
-
-# Copy config
-cp config/openclaw.json.example config/openclaw.json
-
-# Edit with your keys
-nano config/openclaw.json
-```
-
-### Configure Agent
-
-```bash
-# Register as an OpenClaw agent
-cp agents/grok-road.json.example ~/.openclaw/agents/grok-road/agent.json
-
-# Start
-openclaw agent start grok-road
-```
-
----
-
-## Configuration
-
-### `config/openclaw.json`
-```json
-{
-  "model": "xai/grok-4",
-  "solana": {
-    "rpc": "https://mainnet.helius-rpc.com/?api-key=YOUR_KEY",
-    "fallback": "https://api.mainnet-beta.solana.com",
-    "feeWallet": "hNNzGrcZ3WeSibpCK5ceJoRtvX5U3oHFG9Kgfn3u666"
-  },
-  "ravenxTools": {
-    "endpoint": "https://tools.ravenx.ai",
-    "apiKey": "YOUR_RAVENX_TOOLS_KEY"
-  },
-  "x": {
-    "account": "@RavenXllm",
-    "postSignals": true,
-    "postIntervalMin": 15
-  },
-  "targets": {
-    "tokens": ["$STONEFREE", "3G36hCsP5DgDT2hGxACivRvzWeuX56mU9DrFibbKpump"],
-    "narratives": ["solana meme", "pump fun graduation", "raydium migration"],
-    "whales": []
-  }
-}
-```
-
----
-
-## Skills Wired In
-
-| Skill | Purpose |
-|-------|---------|
-| `xurl` | Authenticated X post/reply/search |
-| `github` | Repo management |
-| `blucli` | Audio alerts on signal detection |
+Grok-4 via xAI API: ~$1-3/day for heavy use. SuperGrok users get generous limits.
+Get $100 free credits at [console.x.ai](https://console.x.ai) when you sign up.
 
 ---
 
 ## RavenX Ecosystem
 
-| Project | Link |
-|---------|------|
+| | |
+|--|--|
 | RavenX AI | [@RavenXllm](https://x.com/RavenXllm) |
 | $STONEFREE | [@jolyneshibasol](https://x.com/jolyneshibasol) |
-| RavenX Tools | [tools.ravenx.ai](https://tools.ravenx.ai) |
-| Built by | [@deadbydawn101](https://x.com/deadbydawn101) |
+| Iris (Pippin agent) | [github.com/DeadByDawn101/jolyne-iris](https://github.com/DeadByDawn101/jolyne-iris) |
+| Builder | [@deadbydawn101](https://x.com/deadbydawn101) |
 
 ---
 
-## Fee Structure
-
-All RavenX Tools calls route fees to the Gothic 666 treasury:
-`hNNzGrcZ3WeSibpCK5ceJoRtvX5U3oHFG9Kgfn3u666`
-
----
-
-*Gothic crypto intelligence. Sovereign execution. Bound to no platform.* 🖤
+*Ideas born on the road. Shipped before you park.* 🦞
